@@ -1,0 +1,40 @@
+Structure du dossier pour le volume New Volume
+Le numéro de série du volume est 4445-4ACE
+D:.
+|   aborescence.txt
+|   DEV_4_PATRON_BUILDER_CHIENDJE_KOYEU_LEONEL.docx
+|   README.md
+|   
++---.vscode
+|       settings.json
+|       
++---lib
+\---src
+    |   App.java
+    |   
+    +---exemple_du_cours
+    |       Client.java
+    |       Directeur.java
+    |       Exemple_du_cours.dia
+    |       Exemple_du_cours.dia~
+    |       Exemple_du_cours.jpeg
+    |       MonteurPizza.java
+    |       MonteurPizzaPiquante.java
+    |       MonteurPizzaReine.java
+    |       Pizza.java
+    |       
+    +---exemple_du_cours_modifie
+    |       Client.java
+    |       Exemple_du_cour_modifie.dia
+    |       Exemple_du_cour_modifie.dia~
+    |       Exemple_du_cour_modifie.jpeg
+    |       Mecanicien.java
+    |       Voiture.java
+    |       VoitureBuilder.java
+    |       VoitureElectriqueBuilder.java
+    |       
+    \---modele_generique
+            Builder_modele_generique.dia
+            Builder_modele_generique.dia~
+            Builder_modele_generique.jpeg
+            
